@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", var(--font-sans);
+
+  --color-primary: #6C5CE7;
+  --color-accent: #00D2FF;
+  --color-background: #0B1020;
+  --color-surface: #111827;
+  --color-surface-hover: #1F2937;
+  
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-slate-200 antialiased font-sans;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-surface/60 backdrop-blur-xl border border-white/10;
+  }
+  
+  .glass-card {
+    @apply bg-surface/60 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl;
+  }
+  
+  .neon-glow {
+    @apply shadow-[0_0_20px_rgba(108,92,231,0.3)];
+  }
+  
+  .ai-gradient-text {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent transition-all duration-300;
+  }
+}
+
+

@@ -1,0 +1,6 @@
+{
+  "name": "Nova Agent",
+  "description": "An autonomous AI workspace for task planning, web search, document generation, and image creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
